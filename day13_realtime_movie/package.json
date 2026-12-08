@@ -1,0 +1,19 @@
+{
+  "name": "day13-realtime-movie",
+  "version": "1.0.0",
+  "description": "Day 13 realtime events for movie discovery app",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --runInBand",
+    "demo:edge": "node src/demo-edge-case.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
