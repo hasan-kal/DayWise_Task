@@ -1,0 +1,19 @@
+{
+  "name": "day14-file-upload-transport",
+  "version": "1.0.0",
+  "description": "Day 14 safe file upload flow for public transport companion",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.1.1"
+  }
+}
