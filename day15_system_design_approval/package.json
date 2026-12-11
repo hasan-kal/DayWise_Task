@@ -1,0 +1,9 @@
+{
+  "name": "day15-system-design-approval",
+  "version": "1.0.0",
+  "description": "Day 15 system design fundamentals for document approval workflow",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node tests/system_design_test.js"
+  }
+}
