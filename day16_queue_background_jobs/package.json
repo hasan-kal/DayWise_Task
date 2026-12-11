@@ -1,0 +1,14 @@
+{
+  "name": "day16-queue-background-jobs",
+  "version": "1.0.0",
+  "description": "Day 16 queue and background jobs for API monitoring dashboard",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node tests/day16.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
